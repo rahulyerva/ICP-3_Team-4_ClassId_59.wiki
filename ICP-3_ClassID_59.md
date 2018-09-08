@@ -15,12 +15,37 @@ Firstly, I have downloaded the Source API keys of both Nutritionix and IBM Watso
 
 **Required Screenshots:**
 
-1.)Home Page:
+1.)Input Page:
+![](https://github.com/rahulyerva/ICP-3_Team-4_ClassId_59/blob/master/ICP-3_Documentation/Home_Page.JPG)
+
 
 2.)Output Page:
+![](https://github.com/rahulyerva/ICP-3_Team-4_ClassId_59/blob/master/ICP-3_Documentation/Output.JPG)
+
+
+3.) Output Page in Mobile:
+
+
+
+![](https://github.com/rahulyerva/ICP-3_Team-4_ClassId_59/blob/master/ICP-3_Documentation/Phone_Mode.JPG)
 
 **Code Explanation:**
 
+![Calling getInfo() and speech() functions in html page](https://github.com/rahulyerva/ICP-3_Team-4_ClassId_59/blob/master/ICP-3_Documentation/html_funccall.JPG)
+
+Here , we are calling two functions getInfo and speech in the html page.
+
+
+![Defining the functions in JavaScript file](https://github.com/rahulyerva/ICP-3_Team-4_ClassId_59/blob/master/ICP-3_Documentation/JavaScript_Func.JPG)
+
+Above functions are defined in the JavaScript page as above.
+
+![Fetching the Required Info from the Nutritionix website](https://github.com/rahulyerva/ICP-3_Team-4_ClassId_59/blob/master/ICP-3_Documentation/grms_cals_js.JPG)
+
+Here we are fetching the required details of food items from the source website.
+
+Team Members Github Link:
+https://github.com/kaphc/CS5551_ASE_ICP/wiki/ICP-3
 
 
 
